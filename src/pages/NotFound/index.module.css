@@ -1,0 +1,64 @@
+.notFound {
+    font-family: "Poppins", sans-serif;
+    background-color: #0f172a;
+    color: #e5e7eb;
+    text-align: center;
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px 20px;
+  }
+  
+  .notFound h1 {
+    font-size: 6rem;
+    font-weight: bold;
+    color: #22d3ee;
+    margin-bottom: 10px;
+  }
+  
+  .notFound h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #38bdf8;
+  }
+  
+  .notFound p {
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto 25px;
+    line-height: 1.6;
+    color: #cbd5e1;
+  }
+  
+  .homeBtn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #22d3ee;
+    color: #0f172a;
+    font-weight: bold;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s ease;
+  }
+  
+  .homeBtn:hover {
+    background: #0ea5e9;
+    color: #fff;
+  }
+  
+ 
+  @media (max-width: 768px) {
+    .notFound h1 {
+      font-size: 4rem;
+    }
+  
+    .notFound h2 {
+      font-size: 1.5rem;
+    }
+  
+    .notFound p {
+      font-size: 1rem;
+    }
+  }
+  
